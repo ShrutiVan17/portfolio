@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shruti Vanparia | AI Engineer, RAG, Agents & LLM Evaluation</title>
-<meta name="description" content="Shruti Vanparia is an AI Engineer in Dallas, TX, building RAG systems, AI agents, and LLM evaluation for enterprise workflows. Available for relocation.">
+<title>Shruti Vanparia | AI Engineer in Dallas | AI Agents, RAG, Chatbots</title>
+<link rel="canonical" href="https://shrutivan17.github.io/portfolio/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shruti Vanparia","jobTitle":"AI Engineer","url":"https://shrutivan17.github.io/portfolio/","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX","addressCountry":"US"},"alumniOf":"The University of Texas at Dallas","knowsAbout":["AI agents","Large language models","Retrieval-augmented generation","Chatbot testing","Python","SQL"],"sameAs":["https://github.com/ShrutiVan17","https://www.linkedin.com/in/shruti-17s/"]}</script>
+<meta name="description" content="Shruti Vanparia is an AI Engineer in Dallas, TX. See live AI agents, chatbots, RAG and forecasting projects in Python, with code on GitHub. Open to relocation.">
 <meta property="og:title" content="Shruti Vanparia | AI Engineer">
 <meta property="og:description" content="RAG systems, AI agents, and LLM evaluation for enterprise workflows.">
 <style>
@@ -110,8 +112,8 @@
   <div class="wrap">
     <div class="eyebrow">AI Engineer · Dallas, TX · Available for relocation</div>
     <h1>I build RAG systems and AI agents that teams can trust.</h1>
-    <p class="role">2+ years of generative AI and ML work for enterprise customer workflows.</p>
-    <p class="sub">At Verizon I design and deploy conversational and generative AI with retrieval, evaluation, and human review, so failures are caught before customers see them.</p>
+    <p class="role">I build AI agents that do real work, then try to break them before a customer can.</p>
+    <p class="sub">I work on a customer-service chatbot. I joined as a tester and now build parts of it too. You can try my own agents below.</p>
     <div class="btns">
       <a class="btn primary" href="#projects">View projects</a>
       <a class="btn" href="https://shrutivan17.github.io/portfolio/Shruti_Vanparia_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
@@ -126,16 +128,38 @@
   <div class="wrap">
     <div class="eyebrow reveal">Selected work</div>
     <h2 class="reveal">Projects</h2>
-    <p class="lead reveal">Three projects that show retrieval, agents, and evaluation. Each links to working code or a live demo.</p>
+    <p class="lead reveal">AI agents, retrieval and testing. Each one links to working code or a live demo.</p>
 
     <div class="metrics reveal">
-      <div class="metric"><div class="val">66 / 66</div><div class="lbl">evaluation cases passed on a small synthetic test set</div></div>
-      <div class="metric"><div class="val">0</div><div class="lbl">unsafe approvals in that same test</div></div>
-      <div class="metric"><div class="val">0.82</div><div class="lbl">F1 on query classification, up from 0.74 (Shreeji Plast)</div></div>
+      <div class="metric"><div class="val">20+</div><div class="lbl">wrong answers, bugs and edge cases reported in a customer-service chatbot</div></div>
+      <div class="metric"><div class="val">15.1%</div><div class="lbl">sales forecast error, down from 17.3% for the simple method</div></div>
+      <div class="metric"><div class="val">37</div><div class="lbl">automated tests behind ShopNest, my support agent</div></div>
     </div>
-    <p class="metric-note reveal">The first two numbers come from a small synthetic test, not production traffic.</p>
+    <p class="metric-note reveal">The forecast uses about 1 million public retail sales records.</p>
 
     <div class="projects">
+      <article class="project reveal">
+        <div>
+          <div class="tag">AI agent · Customer support</div>
+          <h3>ShopNest Support Agent</h3>
+          <p class="problem">A support agent for a demo online store. It verifies the customer, tracks orders, answers policy questions and handles refunds.</p>
+          <ul>
+            <li>Refunds over $50 wait for a person to approve</li>
+            <li>Business rules live in code, not only in the prompt</li>
+            <li>12 full test conversations check tool use, results and data leaks</li>
+          </ul>
+        </div>
+        <div class="side">
+          <h4>Stack</h4>
+          <p class="stack">Python · FastAPI · NVIDIA Nemotron 3 · SQLite · Docker</p>
+          <div class="links">
+            <a href="https://shopnest-support-agent.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/ShrutiVan17/shopnest-support-agent" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+          <p class="note">Free hosting: the first load may take a minute.</p>
+        </div>
+      </article>
+
       <article class="project reveal">
         <div>
           <div class="tag">Agentic AI · Human-in-the-loop</div>
@@ -202,7 +226,7 @@
 <section id="experience" class="divider">
   <div class="wrap">
     <div class="eyebrow reveal">Experience</div>
-    <h2 class="reveal">Production AI work</h2>
+    <h2 class="reveal">Where I’ve worked</h2>
 
     <div class="reveal" style="margin-top:32px">
       <div class="job">
@@ -214,25 +238,26 @@
           <h3>AI/ML Engineer</h3>
           <div class="org">Verizon · Contract</div>
           <ul>
-            <li>Designed and deployed conversational and generative AI with Dialogflow CX, Azure OpenAI, and RAG for billing, technical support, and account-servicing workflows.</li>
-            <li>Built FastAPI and XGBoost inference endpoints for real-time fraud detection, with SHAP explanations and feature refinement that reduced false positives.</li>
-            <li>Integrated BERT-based embeddings into product search and ranking APIs, and evaluated retrieval quality to improve relevance.</li>
-            <li>Deployed on AWS (SageMaker, ECS, S3) with MLflow, Docker, and GitHub Actions CI/CD.</li>
+            <li>Moved from testing a customer-service AI chatbot to building parts of it in Python and FastAPI.</li>
+            <li>Reported 20+ wrong answers, bugs and edge cases, then worked with engineers on the fixes.</li>
+            <li>Kept the bot steady when a connected system fails by adding input checks and fallback replies.</li>
+            <li>Kept missing and duplicate customer records out of the bot’s data with SQL and Python checks.</li>
           </ul>
         </div>
       </div>
 
       <div class="job">
         <div>
-          <div class="when">Gujarat, India</div>
+          <div class="when">Jan 2023 – May 2024</div>
+          <div class="muted" style="font-size:14px">Gujarat, India</div>
         </div>
         <div>
           <h3>Software Engineer</h3>
           <div class="org">Shreeji Plast Pvt. Ltd</div>
           <ul>
-            <li>Developed Java Spring Boot REST APIs for telecom and BFSI clients, covering billing, account management, and service requests.</li>
-            <li>Integrated ML intent classification into chatbot backend services, raising F1-score from 0.74 to 0.82 with TF-IDF features.</li>
-            <li>Cut chatbot fallback rates by 10–12% by cleaning chat logs into retraining datasets.</li>
+            <li>Saved 2 to 5 hours of manual work a week by automating inventory and production data with Python and SQL.</li>
+            <li>Gave the owner early warning of material shortages with recurring reports.</li>
+            <li>Led 10 operations and data staff and checked their numbers before they reached planning.</li>
           </ul>
         </div>
       </div>
@@ -247,19 +272,19 @@
     <div class="skill-groups reveal">
       <div class="skill-group">
         <h3>Generative AI & agents</h3>
-        <p>LLMs, RAG, agentic AI, tool calling, structured outputs, LangGraph, LangChain, LlamaIndex, MCP, Azure OpenAI, Gemini, Amazon Bedrock, Dialogflow CX</p>
+        <p>LLMs, AI agents, RAG, tool calling, prompt engineering, Google Gemini, Amazon Bedrock, NVIDIA Nemotron, Ollama, Strands Agents SDK, OpenClaw</p>
       </div>
       <div class="skill-group">
         <h3>Evaluation & safety</h3>
-        <p>RAGAS, DeepEval, promptfoo, LLM-as-a-judge, golden datasets, hallucination evals, prompt-injection defense, guardrails, Langfuse, OpenTelemetry</p>
+        <p>LLM evaluation, test scenarios, guardrails, prompt-injection testing, human approval steps, audit logs, release checks</p>
       </div>
       <div class="skill-group">
         <h3>Retrieval & ML</h3>
-        <p>Hybrid search, reranking, pgvector, FAISS, BERT embeddings, PyTorch, PEFT, Transformers, scikit-learn, XGBoost, SHAP, PySpark, NLP</p>
+        <p>BM25 and TF-IDF search, PyTorch, Transformers, PEFT / LoRA, scikit-learn, pandas, forecasting, churn models</p>
       </div>
       <div class="skill-group">
         <h3>Backend & cloud</h3>
-        <p>Python, FastAPI, Pydantic, REST APIs, Pytest, SQL, Java Spring Boot, Streamlit, React, Docker, AWS (SageMaker, ECS, S3), Databricks, MLflow, GitHub Actions</p>
+        <p>Python, SQL, FastAPI, Pydantic, REST APIs, pytest, Docker, GitHub Actions, Streamlit, PostgreSQL, SQLite, Snowflake, Power BI, Tableau</p>
       </div>
     </div>
   </div>
@@ -290,7 +315,7 @@
   <div class="wrap">
     <div class="eyebrow reveal">Contact</div>
     <h2 class="reveal">Let's talk about your AI roadmap.</h2>
-    <p class="lead reveal">I'm looking for AI Engineer and Generative AI Engineer roles. Based in Dallas and available for relocation. Happy to walk through any project in detail.</p>
+    <p class="lead reveal">I'm looking for a full-time AI Engineer, ML Engineer or Data Analyst role. Based in Dallas and available for relocation. Happy to walk through any project in detail.</p>
     <a class="email reveal" href="mailto:s.vanparia8@gmail.com">s.vanparia8@gmail.com</a>
     <div class="btns reveal">
       <a class="btn" href="https://www.linkedin.com/in/shruti-17s/" target="_blank" rel="noopener">LinkedIn ↗</a>
